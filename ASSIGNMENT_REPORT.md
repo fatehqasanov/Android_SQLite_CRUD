@@ -58,7 +58,7 @@ CREATE TABLE products (
 
 ## 5. File Links in Repository
 
-- **HTML Printable Report:** [ASSIGNMENT_REPORT.html](file:///C:/Users/fateh/AndroidStudioProjects/CRUD/ASSIGNMENT_REPORT.html) (Open in browser to print/save as PDF)
+- **Public Git Repository URL:** [https://github.com/fatehqasanov/Android_SQLite_CRUD](https://github.com/fatehqasanov/Android_SQLite_CRUD)
 - **Database Helper:** [DatabaseHelper.java](file:///C:/Users/fateh/AndroidStudioProjects/CRUD/app/src/main/java/com/fhasanli/crud/DatabaseHelper.java)
 - **Main Activity:** [MainActivity.java](file:///C:/Users/fateh/AndroidStudioProjects/CRUD/app/src/main/java/com/fhasanli/crud/MainActivity.java)
 - **Layout File:** [activity_main.xml](file:///C:/Users/fateh/AndroidStudioProjects/CRUD/app/src/main/res/layout/activity_main.xml)
